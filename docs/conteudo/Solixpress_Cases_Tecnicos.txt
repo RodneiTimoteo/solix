@@ -1,0 +1,276 @@
+SOLIXPRESS — DESCRIÇÕES TÉCNICAS DOS CASES
+Documento de apoio para apresentação no site
+
+============================================================
+CASE 01 — FARINHA DE TRIGO
+============================================================
+
+Processo de impressão:
+Rotogravura.
+
+Substrato:
+Papel Kraft branco.
+
+Descrição técnica:
+Preparação técnica de embalagem de farinha de trigo de 1 kg para impressão em rotogravura, contemplando a adaptação da arte ao layout técnico e a montagem com repetição para gravação dos cilindros.
+
+Operações confirmadas:
+- Adaptação ao layout técnico;
+- Separação de cores;
+- Utilização de cores especiais Pantone;
+- Montagem e repetição para cilindros;
+- Trapping;
+- Ajustes de registro;
+- Ajustes de textos e elementos gráficos;
+- Conferência técnica e fechamento dos arquivos.
+
+Softwares utilizados:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+Não marcar como executados neste case:
+- Conversão e tratamento de cores;
+- Prova digital.
+
+============================================================
+CASE 02 — PUDIM
+============================================================
+
+Processo de impressão:
+Rotogravura.
+
+Substrato:
+Mix Paper.
+
+Descrição técnica:
+Preparação técnica da embalagem de pudim para impressão em rotogravura, incluindo adaptação ao layout técnico, separação e tratamento cromático, preparação de cores especiais e montagem com repetição para gravação dos cilindros.
+
+Operações confirmadas:
+- Adaptação ao layout técnico;
+- Separação de cores;
+- Conversão e tratamento cromático;
+- Cores especiais Pantone;
+- Montagem e repetição para cilindros;
+- Trapping;
+- Ajustes de registro;
+- Tratamento de imagens;
+- Ajustes de cobertura e intensidade de tinta;
+- Conferência técnica e fechamento dos arquivos.
+
+Softwares utilizados:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+Não marcar como executada neste case:
+- Prova digital.
+
+============================================================
+CASE 03 — REFRESCO EM PÓ
+============================================================
+
+Processo de impressão:
+Pendente de identificação. No checklist, a opção “Outro” foi marcada, mas o processo específico não foi preenchido.
+
+Substrato:
+Filme metalizado.
+
+Descrição técnica:
+Preparação técnica de embalagem de refresco em pó para impressão em substrato metalizado. O trabalho registrado contempla separação e tratamento de cores, montagem e repetição, ajustes de impressão e preparação de branco de fundo.
+
+Operações confirmadas:
+- Separação de cores;
+- Conversão e tratamento cromático;
+- Cores especiais Pantone;
+- Montagem e repetição;
+- Trapping;
+- Ajustes de registro;
+- Curvas de compensação;
+- Ajuste de ganho de ponto;
+- Preparação do branco de fundo;
+- Tratamento de imagens;
+- Conferência técnica e fechamento dos arquivos.
+
+Softwares utilizados:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+Não marcar como executadas:
+- Definição de lineatura e retícula;
+- Controle de sobreimpressão.
+
+Pendente:
+- Identificar qual é o processo indicado em “Outro” (não presumir flexografia banda estreita ou larga, nem rotogravura).
+
+============================================================
+CASE 04 — SIDRA SEM ÁLCOOL | SABOR MAÇÃ
+============================================================
+
+Processo de impressão:
+Rotogravura (conforme registro anterior).
+
+Substrato/apresentação:
+Sleeve termoencolhível aplicado a garrafa PET.
+
+Descrição técnica:
+Preparação técnica de arte para sleeve termoencolhível, com adaptação ao layout técnico, compensação de distorção e tratamento dos elementos gráficos para adequação à aplicação na embalagem.
+
+Operações confirmadas da Solixpress:
+- Adaptação ao layout técnico do sleeve;
+- Compensação de distorção;
+- Separação de cores;
+- Conversão e tratamento cromático;
+- Cores especiais Pantone;
+- Trapping;
+- Tratamento de imagens;
+- Ajustes da área de cola;
+- Prova digital.
+
+Não marcar como executadas:
+- Ajustes de registro;
+- Ajustes de solda;
+- Ajustes de sobreposição;
+- Curvas de compensação;
+- Ajuste de ganho de ponto;
+- Conferência e fechamento dos arquivos.
+
+Simulação de encolhimento — parceiro especializado:
+O parceiro entrega dois resultados:
+- Arte deformada e compensada;
+- Simulação 3D do sleeve aplicado à garrafa.
+
+A simulação é realizada pelo parceiro especializado com software específico da Esko. A Solixpress realiza diretamente a preparação e os ajustes técnicos da arte e integra os resultados do parceiro ao fluxo do projeto. Não atribuir à Solixpress a operação direta do software de simulação.
+
+Softwares utilizados diretamente pela Solixpress:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+============================================================
+CASE 05 — RÓTULO DELAN-RELAN
+============================================================
+
+Processo de impressão:
+Flexografia banda estreita.
+
+Tecnologia:
+Delan-Relan — preparação do verso do rótulo para impressão diretamente na camada adesiva.
+
+Descrição técnica:
+Preparação técnica de rótulo autoadesivo com tecnologia Delan-Relan, incluindo preparação específica do verso e adequação das informações destinadas à impressão na camada adesiva.
+
+Operações confirmadas:
+- Preparação do verso Delan-Relan;
+- Separação de cores;
+- Conversão e tratamento cromático;
+- Montagem e repetição;
+- Trapping;
+- Tratamento de imagens;
+- Preparação das informações para impressão na camada adesiva;
+- Conferência e fechamento dos arquivos.
+
+Não marcar como executadas:
+- Adaptação ao formato e layout técnico;
+- Ajustes de registro;
+- Ajustes de textos e elementos gráficos.
+
+Softwares utilizados:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+============================================================
+CASE 06 — ÁGUA DE COCO | RÓTULO ADESIVO
+============================================================
+
+Substrato:
+BOPP perolizado.
+
+Processo de impressão:
+Flexografia banda estreita.
+
+Descrição técnica:
+Preparação técnica de rótulo autoadesivo para embalagem de água de coco, utilizando BOPP perolizado como substrato. O projeto contempla preparação de arte, separação e tratamento cromático, montagem e repetição para impressão flexográfica.
+
+Operações confirmadas:
+- Adaptação ao layout técnico do rótulo;
+- Separação de cores;
+- Conversão e tratamento cromático;
+- Cores especiais Pantone;
+- Trapping;
+- Ajustes de registro;
+- Montagem e repetição;
+- Tratamento de imagens;
+- Conferência técnica;
+- Fechamento dos arquivos.
+
+Softwares utilizados:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+Não marcar como executadas:
+- Ajustes específicos para BOPP perolizado;
+- Preparação de branco de fundo ou branco de calço.
+
+============================================================
+CASE 07 — ÁGUA MINERAL | RÓTULO ADESIVO
+============================================================
+
+Substrato:
+PET metalizado.
+
+Processo de impressão:
+Flexografia banda estreita.
+
+Descrição técnica:
+Preparação técnica de rótulo adesivo para embalagem de água mineral, utilizando filme PET metalizado como substrato. O PET metalizado é um filme de poliéster com acabamento metalizado, que confere ao rótulo aparência brilhante e efeito visual metalizado. O trabalho envolve preparação da arte para impressão flexográfica, com atenção à separação e ao tratamento cromático sobre esse substrato.
+
+Operações confirmadas:
+- Adaptação ao layout técnico do rótulo;
+- Separação de cores;
+- Conversão e tratamento cromático;
+- Trapping;
+- Montagem e repetição;
+- Tratamento de imagens;
+- Conferência técnica;
+- Fechamento dos arquivos.
+
+Softwares utilizados:
+- Esko ArtPro+;
+- Adobe Illustrator;
+- Adobe Photoshop.
+
+Não marcar como executadas:
+- Cores especiais Pantone;
+- Ajustes de registro;
+- Controle de áreas metalizadas;
+- Aplicação de branco de calço/reserva.
+
+============================================================
+ORGANIZAÇÃO OFICIAL DO PORTFÓLIO
+============================================================
+
+01 — Farinha de Trigo
+02 — Pudim
+03 — Refresco em Pó
+04 — Sidra sem Álcool | Sabor Maçã
+05 — Rótulo Delan-Relan
+06 — Água de Coco
+07 — Água Mineral
+
+============================================================
+DIRETRIZES PARA PUBLICAÇÃO NO SITE
+============================================================
+
+- Ocultar todas as marcas dos clientes.
+- Ocultar nomes de clientes e fabricantes.
+- Remover informações confidenciais, códigos, dados técnicos proprietários e elementos que permitam identificar o cliente.
+- As embalagens podem ser apresentadas como projetos demonstrativos, sem sugerir que a Solixpress fabricou ou imprimiu o produto.
+- Usar sempre a logo original Solixpress fornecida pela empresa.
+- Não redesenhar a logo.
+- Não substituir a logo por versões geradas por IA.
+- Não alterar cores, proporções, tipografia ou elementos da marca.
+- A aplicação da logo deve ser feita com o arquivo original, preservando integralmente sua construção.
