@@ -9,39 +9,39 @@ Atualizado em 30 de novembro de 2026.
 - Identidade visual baseada na proposta visual 02, com escala tipográfica revisada, linguagem gráfica azul e acentos cromáticos da marca.
 - Home com carrossel de quatro artes fornecidas em proporção integral, faixa contínua de serviços e destaques do portfólio.
 - Portfólio com sete projetos demonstrativos, imagens de aplicação, ilustrações técnicas e detalhes em painel modal.
-- Contato com e-mail, Instagram e LinkedIn em cartões equivalentes, centralizados em configuração compartilhada.
+- Contato com e-mail, Instagram e LinkedIn funcionais, além de um quarto cartão informativo para o WhatsApp ainda sem número confirmado.
 - Controles de movimento, suporte a movimento reduzido, navegação por teclado e foco visível preservados.
 - Branch atual: `main`. Não há remoto Git configurado neste checkpoint.
 
 ## Último trabalho concluído
 
-Rodada de consolidação da identidade visual nas cinco páginas:
+Rodada de refinamento do cabeçalho, da Home, do Portfólio e do conteúdo institucional:
 
-- logo oficial ampliada no cabeçalho e no rodapé, sem recorte ou alteração do arquivo;
-- carrossel mantido na escala aprovada, com intervalo automático de 6 segundos e sem controle individual de reprodução;
-- setas, indicadores, toque, teclado, pausa por interação e integração ao controle geral de movimentos preservados;
-- família compartilhada de curvas conectivas em SVG, com terminações arredondadas e a paleta Solix;
-- composição de 2012 ampliada e conectada, mantendo Recife · Brasil legível;
-- abertura de Serviços reforçada com camadas de preparação gráfica, registros e separação de cores;
-- cartões reais do Portfólio conectados por curvas discretas posicionadas atrás das imagens;
-- abertura de Contato diferenciada por três módulos conectados, representando os canais oficiais;
-- cartões de contato mantidos com dimensões equivalentes e ícones reconhecíveis de Instagram e LinkedIn;
-- descrições dos cards de serviços alinhadas e comentário de construção do layout removido do conteúdo comercial;
-- alinhamentos laterais das aberturas e do bloco final harmonizados com cabeçalho, conteúdo e rodapé.
+- faixa de revisão e controle visual de movimento removidos, sem retirar `prefers-reduced-motion`, pausas por interação ou a lógica compartilhada de proteção;
+- cabeçalho com fundo em toda a largura, conteúdo interno em três áreas e menu centralizado independentemente da logo e do botão;
+- navegação adaptada para menu recolhível em tablet e celular, sem sobreposições ou rolagem horizontal;
+- carrossel alinhado ao mesmo contêiner do cabeçalho, da linha inicial da logo ao limite externo do botão em desktop, preservando as artes integrais e o intervalo de 6 segundos;
+- conexões do Portfólio reforçadas com traços arredondados e trechos em turquesa, magenta e laranja atrás dos três exemplos;
+- ações de e-mail, Instagram e LinkedIn ajustadas para azul, magenta e laranja, respectivamente, com contraste equivalente;
+- quarto cartão de contato preparado para WhatsApp, sem número, link ou ação fictícia;
+- história completa fornecida pelo cliente incorporada somente à página A Solix, preservando “massa”, “cheiro” e “trelas”;
+- seções “O que fazemos” e “A nossa origem” da Home aplicadas sobre o azul da marca, com cards claros e textos de alto contraste;
+- logo ampliada, sete cases, modal, faixa contínua, conteúdos técnicos e canais oficiais existentes preservados.
 
 ## Verificações desta rodada
 
 - `npm run typecheck`: concluído sem erros.
-- `npm run build`: concluído com exportação estática das cinco rotas. O cache `.next` precisou ser limpo e o build repetido após bloqueios intermitentes do OneDrive; a tentativa final passou.
-- Revisão visual real em navegador: cinco páginas em desktop e em viewport de 390 px, sem rolagem horizontal e sem erros no console.
-- Cabeçalho, logo, quatro composições internas, ícones sociais, cartões de contato e rodapé conferidos visualmente.
-- Carrossel verificado no navegador: avanço após aproximadamente 6,4 segundos, ausência do botão individual e pausa mantida após interação manual.
-- Modal revalidado em desktop e celular, com rolagem inicial em zero, barra e título separados e largura sem overflow.
-- `prefers-reduced-motion` foi revisado em código; a preferência do sistema não foi emulada no navegador nesta rodada.
+- `npm run build`: concluído com exportação estática das cinco rotas em uma cópia temporária exata fora do OneDrive; no diretório original, o OneDrive bloqueou intermitentemente a criação de subpastas em `.next`.
+- Revisão visual real em navegador nas larguras de 1440 px, 820 px e 390 px, sem rolagem horizontal e sem erros no console.
+- Cabeçalho durante a rolagem, menu desktop centralizado, menu recolhível aberto no tablet e ausência da antiga faixa superior conferidos.
+- Carrossel alinhado exatamente à logo e ao limite do botão em desktop, mantendo proporção e imagem integral.
+- Seções azuis, história completa, composição de 2012 e conexões do Portfólio conferidas visualmente.
+- Quatro cartões de contato conferidos em duas colunas no desktop e uma coluna no celular, com dimensões equivalentes, cores corretas e nenhum link no cartão de WhatsApp.
+- `prefers-reduced-motion` e as pausas por interação foram revisados em código; a preferência do sistema não foi emulada no navegador nesta rodada.
 
 ## Pendências confirmadas
 
-- Confirmar WhatsApp e endereço público antes de qualquer inclusão.
+- Confirmar o número oficial do WhatsApp antes de transformar o cartão informativo em canal funcional; confirmar também o endereço público antes de qualquer inclusão.
 - Validar tecnicamente os serviços e confirmar se a Solix realiza impressão.
 - Validar a tipografia e a padronização das cores digitais com o manual oficial.
 - Concluir testes especializados de contraste, movimento reduzido em ambiente emulado e desempenho.
