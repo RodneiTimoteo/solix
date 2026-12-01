@@ -39,15 +39,29 @@ Rodada de refinamento do cabeçalho, da Home, do Portfólio e do conteúdo insti
 - Quatro cartões de contato conferidos em duas colunas no desktop e uma coluna no celular, com dimensões equivalentes, cores corretas e nenhum link no cartão de WhatsApp.
 - `prefers-reduced-motion` e as pausas por interação foram revisados em código; a preferência do sistema não foi emulada no navegador nesta rodada.
 
-## Pendências confirmadas
+## Ajustes e verificações pendentes
 
-- Confirmar o número oficial do WhatsApp antes de transformar o cartão informativo em canal funcional; confirmar também o endereço público antes de qualquer inclusão.
-- Validar tecnicamente os serviços e confirmar se a Solix realiza impressão.
-- Validar a tipografia e a padronização das cores digitais com o manual oficial.
-- Concluir testes especializados de contraste, movimento reduzido em ambiente emulado e desempenho.
-- Obter a aprovação final do cliente, definir hospedagem e realizar a publicação.
+- Validar tecnicamente as descrições dos quatro serviços e confirmar se a Solix realiza impressão; até lá, manter a comunicação restrita a arte-final, consultoria técnica e pré-impressão.
+- Validar a tipografia e a padronização das cores digitais com o manual oficial; Barlow Condensed e DM Sans continuam sendo escolhas da proposta, não fontes declaradas como oficiais.
+- Executar testes especializados de contraste, navegação completa por teclado, movimento reduzido em ambiente emulado e desempenho.
+- Confirmar com o cliente se as quatro artes atuais do carrossel são as versões finais e substituir apenas mediante novo material aprovado.
+- Substituir os sete cases demonstrativos quando o portfólio definitivo for fornecido, sem inventar clientes, resultados ou estatísticas.
 - Manter a indexação desativada enquanto o site estiver em revisão.
 
-## Próximo passo
+## Informações pendentes do cliente
 
-Prosseguir pela validação técnica dos serviços, pela validação da tipografia e pelos testes especializados de acessibilidade e desempenho antes da aprovação final e da definição de hospedagem.
+- Número oficial do WhatsApp. O cartão está preparado, mas permanece apenas como “WhatsApp — em breve”, sem link ou ação funcional.
+- Endereço público que poderá ser divulgado no site.
+- Confirmação técnica dos serviços e da eventual realização de impressão.
+- Validação final de tipografia e cores digitais conforme o manual da marca.
+- Confirmação das artes definitivas do carrossel e envio do portfólio final.
+- Aprovação final do site, definição de hospedagem e autorização expressa antes de qualquer publicação, configuração de domínio ou envio para remoto.
+
+## Orientações para retomar amanhã
+
+1. Ler `AGENTS.md` e este arquivo, conferir `git status` e partir do checkpoint mais recente da branch `main`.
+2. Preservar a proposta visual 02, os arquivos oficiais, os sete cases demonstrativos, o modal, o carrossel de 6 segundos e as proteções de movimento existentes.
+3. Priorizar o retorno do cliente e as pendências acima; não criar números, links, clientes, projetos, resultados ou informações comerciais não confirmadas.
+4. Inspecionar os componentes e estilos afetados antes de editar e evitar refatorações sem relação com o ajuste solicitado.
+5. Após novas alterações funcionais, executar `npm run typecheck`, `npm run build` e revisão visual proporcional em desktop, tablet e celular. Se o OneDrive voltar a bloquear `.next`, usar uma cópia temporária exata fora da pasta sincronizada e registrar essa limitação.
+6. Não publicar, não configurar domínio ou DNS e não enviar para remoto sem orientação expressa de Rodnei.
