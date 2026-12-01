@@ -15,27 +15,29 @@ Atualizado em 30 de novembro de 2026.
 
 ## Último trabalho concluído
 
-Rodada de refinamento estético e responsivo nas cinco páginas:
+Rodada de consolidação da identidade visual nas cinco páginas:
 
-- escala compartilhada de títulos, textos, links, menu e rodapé revisada;
-- carrossel reduzido e centralizado no desktop, sem corte, distorção ou `transform: scale`;
-- faixa animada recomposta com três grupos, repetição contínua e acentos cromáticos;
-- cards de serviço compactados, com quatro ícones vetoriais coerentes e específicos;
-- aberturas de Sobre, Serviços, Portfólio e Contato enriquecidas com composições gráficas próprias;
-- história da Solix reorganizada apenas com informações confirmadas;
-- modal dos cases reduzido no desktop, com imagem de apresentação controlada e título livre da barra superior;
-- e-mail, Instagram e LinkedIn equilibrados em três cartões de contato;
-- rodapé reorganizado, com maior destaque para Mapa do site e Canais oficiais;
-- conteúdo de entrada permanece legível sem depender de opacidade ou da execução das animações.
+- logo oficial ampliada no cabeçalho e no rodapé, sem recorte ou alteração do arquivo;
+- carrossel mantido na escala aprovada, com intervalo automático de 6 segundos e sem controle individual de reprodução;
+- setas, indicadores, toque, teclado, pausa por interação e integração ao controle geral de movimentos preservados;
+- família compartilhada de curvas conectivas em SVG, com terminações arredondadas e a paleta Solix;
+- composição de 2012 ampliada e conectada, mantendo Recife · Brasil legível;
+- abertura de Serviços reforçada com camadas de preparação gráfica, registros e separação de cores;
+- cartões reais do Portfólio conectados por curvas discretas posicionadas atrás das imagens;
+- abertura de Contato diferenciada por três módulos conectados, representando os canais oficiais;
+- cartões de contato mantidos com dimensões equivalentes e ícones reconhecíveis de Instagram e LinkedIn;
+- descrições dos cards de serviços alinhadas e comentário de construção do layout removido do conteúdo comercial;
+- alinhamentos laterais das aberturas e do bloco final harmonizados com cabeçalho, conteúdo e rodapé.
 
 ## Verificações desta rodada
 
 - `npm run typecheck`: concluído sem erros.
-- `npm run build`: concluído com exportação estática das cinco rotas. Foi necessário limpar apenas o cache gerado `.next` após um bloqueio de arquivo do OneDrive.
-- Revisão visual real em navegador: cinco páginas em desktop e em viewport de 390 px, sem rolagem horizontal.
-- Interações verificadas em navegador: menu móvel, carrossel e seus controles, faixa contínua, cartões de contato e abertura/fechamento do modal com Escape e retorno de foco.
-- Modal verificado com rolagem inicial em zero, barra e título separados, bloqueio do fundo e dimensões específicas para desktop e celular.
-- `prefers-reduced-motion` e os destinos externos foram revisados em código; a preferência do sistema não foi emulada no navegador e os links sociais não foram abertos externamente nesta rodada.
+- `npm run build`: concluído com exportação estática das cinco rotas. O cache `.next` precisou ser limpo e o build repetido após bloqueios intermitentes do OneDrive; a tentativa final passou.
+- Revisão visual real em navegador: cinco páginas em desktop e em viewport de 390 px, sem rolagem horizontal e sem erros no console.
+- Cabeçalho, logo, quatro composições internas, ícones sociais, cartões de contato e rodapé conferidos visualmente.
+- Carrossel verificado no navegador: avanço após aproximadamente 6,4 segundos, ausência do botão individual e pausa mantida após interação manual.
+- Modal revalidado em desktop e celular, com rolagem inicial em zero, barra e título separados e largura sem overflow.
+- `prefers-reduced-motion` foi revisado em código; a preferência do sistema não foi emulada no navegador nesta rodada.
 
 ## Pendências confirmadas
 
